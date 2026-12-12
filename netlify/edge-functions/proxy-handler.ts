@@ -8,6 +8,7 @@ const PROXY_CONFIG = {
   "/telegram": "https://api.telegram.org",
   "/openai": "https://api.openai.com",
   "/claude": "https://api.anthropic.com",
+  "/openaiwww": "https://www.openai.com",
   "/gemini": "https://generativelanguage.googleapis.com",
   "/meta": "https://www.meta.ai/api",
   "/groq": "https://api.groq.com/openai",
